@@ -1,0 +1,155 @@
+/* ==========================
+   BioSecure AI Login CSS
+   Save as: assets/css/login.css
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #06b6d4);
+    overflow: hidden;
+}
+
+
+/* Animated Background */
+
+body::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: rgba(255, 255, 255, .08);
+    border-radius: 50%;
+    top: -150px;
+    left: -150px;
+    animation: move1 8s infinite alternate;
+}
+
+body::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(0, 255, 255, .08);
+    border-radius: 50%;
+    bottom: -120px;
+    right: -120px;
+    animation: move2 8s infinite alternate;
+}
+
+@keyframes move1 {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(80px);
+    }
+}
+
+@keyframes move2 {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-80px);
+    }
+}
+
+
+/* Login Card */
+
+.login-container {
+    width: 430px;
+    background: rgba(255, 255, 255, .08);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .3);
+    z-index: 10;
+    text-align: center;
+}
+
+
+/* Title */
+
+.login-container h1 {
+    color: white;
+    margin-bottom: 30px;
+    font-size: 34px;
+}
+
+
+/* Inputs */
+
+.login-container input {
+    width: 100%;
+    display: block;
+    margin-top: 18px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    background: white;
+}
+
+
+/* Login Button */
+
+.login-container button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #00d4ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.login-container button:hover {
+    background: #0284c7;
+    transform: scale(1.03);
+}
+
+
+/* Register Link */
+
+.login-container p {
+    margin-top: 20px;
+    color: white;
+    font-size: 16px;
+}
+
+.login-container a {
+    color: #00ffcc;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.login-container a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+
+/* Responsive */
+
+@media(max-width:500px) {
+    .login-container {
+        width: 90%;
+    }
+}

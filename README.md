@@ -64,7 +64,7 @@ BioSecure-AI/
 **1. Clone the repository**
 
 ```bash
-[git clone https://github.com/your-username/BioSecure-AI.git](https://github.com/Vinay059033/BioSecure-AI-AI-Based-Deepfake-Unauthorized-Face-Usage-Detection-System./tree/main)
+[[git clone https://github.com/your-username/BioSecure-AI.git](https://github.com/Vinay059033/BioSecure-AI-AI-Based-Deepfake-Unauthorized-Face-Usage-Detection-System./tree/main)](https://github.com/Vinay059033/BioSecure-AI-AI-Based-Deepfake-Unauthorized-Face-Usage-Detection-System.)
 ```
 
 **2. Navigate to the project directory**

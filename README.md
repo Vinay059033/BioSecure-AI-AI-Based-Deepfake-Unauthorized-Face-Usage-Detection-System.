@@ -1,0 +1,2 @@
+# BioSecure-AI-AI-Based-Deepfake-Unauthorized-Face-Usage-Detection-System.
+BioSecure AI is an AI-powered cybersecurity platform that detects deepfake images and videos and identifies potential facial manipulation. Using Machine Learning, Computer Vision, and facial analysis, it provides fake probability scores, heatmaps, frame analysis, and reports to support digital identity protection and media authenticity verification
